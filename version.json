@@ -1,1 +1,1 @@
-{"versionCode":3,"versionName":"1.0.2","apkUrl":"https://raw.githubusercontent.com/Sandeepsmile390/Apk/main/SecureVault-v1.0.2.apk","releaseNotes":"Allowed screenshots and screen sharing, and fixed UTF-8 BOM JSON parsing in the 1-click updater."}
+{"versionCode":4,"versionName":"1.0.3","apkUrl":"https://raw.githubusercontent.com/Sandeepsmile390/Apk/main/SecureVault-v1.0.3.apk","releaseNotes":"Upgraded Family Sync & Relay with enrolled devices list, Invite Device, Leave Group, smooth Apple-style UI animations, and auto-deleting encrypted relay."}
