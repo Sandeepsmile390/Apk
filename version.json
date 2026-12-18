@@ -1,1 +1,1 @@
-{"versionCode":4,"versionName":"1.0.3","apkUrl":"https://raw.githubusercontent.com/Sandeepsmile390/Apk/main/SecureVault-v1.0.3.apk","releaseNotes":"Upgraded Family Sync & Relay with enrolled devices list, Invite Device, Leave Group, smooth Apple-style UI animations, and auto-deleting encrypted relay."}
+{"versionCode":5,"versionName":"1.0.4","apkUrl":"https://raw.githubusercontent.com/Sandeepsmile390/Apk/main/SecureVault-v1.0.4.apk","releaseNotes":"Fixed cleartext LAN HTTP relay support and added separate Create Group and Join Group options."}
