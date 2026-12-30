@@ -1,10 +1,10 @@
 {
   "appName": "Connecting Neighbors",
   "packageName": "com.connectingneighbors.mobile",
-  "versionName": "2.1.0",
-  "versionCode": 210,
-  "sizeBytes": 60580208,
-  "sha256": "C488341ED545EF1C3378F64A057D5CD69D12A321FE587EADD851F65009D297F4",
-  "apkUrl": "https://raw.githubusercontent.com/Sandeepsmile390/Apk/main/ConnectingNeighbors-v2.1.0.apk",
-  "releaseNotes": "New interlocked-home logo & adaptive icon, floating pill bottom navigation bar, shimmer skeleton loaders, hierarchical system Back button (dashboard exits app), pull-to-refresh across screens, Android system notification channels & Notification Center filters, upgraded Chat (search, edit, delete, read receipts, failed-send retry, quick replies), and in-app background APK updater."
+  "versionName": "2.1.1",
+  "versionCode": 211,
+  "sizeBytes": 60580228,
+  "sha256": "3981EB839C2D116A10256F8FA4A848FD7054E666B93CEFE03367312479C73973",
+  "apkUrl": "https://raw.githubusercontent.com/Sandeepsmile390/Apk/main/ConnectingNeighbors-v2.1.1.apk",
+  "releaseNotes": "Fixed pill nav bar glitch & animation with a smooth sliding emerald-teal capsule, removed zoom-in/out page transitions, harmonized light (#006C66) & dark (#4FD1B8) logo palette, unified chips & segmented controls, removed covered mobile FABs on Marketplace/Feed/Events, and aligned More screen tiles."
 }
